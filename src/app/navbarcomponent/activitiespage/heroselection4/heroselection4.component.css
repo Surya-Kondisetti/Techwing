@@ -1,0 +1,73 @@
+.heroselection{
+  background-image: url(../../../../assets/images/activities_heroselection.png);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  max-width: 100%;
+  height: 100vh;
+}
+
+section{
+  background-color: #fff;
+  height: 87vh;
+}
+
+/* For screens smaller than 1200px */
+@media (max-width: 1200px) {
+  .heroselection {
+    background-size: contain; /* Adjust background size */
+    height: 80vh; /* Reduce height for smaller screens */
+  }
+
+  section {
+    height: 80vh; /* Adjust section height */
+  }
+}
+
+/* For screens smaller than 992px */
+@media (max-width: 992px) {
+  .heroselection {
+    background-size: contain; /* Ensure the background image is scaled properly */
+    height: 75vh; /* Adjust height for smaller screens */
+  }
+
+  section {
+    height: 75vh; /* Adjust section height */
+  }
+}
+
+/* For screens smaller than 768px */
+@media (max-width: 768px) {
+  .heroselection {
+    background-size: contain; /* Background image scaling */
+    height: 70vh; /* Reduce height for better fitting on small screens */
+  }
+
+  section {
+    height: 70vh; /* Adjust section height */
+  }
+}
+
+/* For screens smaller than 576px */
+@media (max-width: 576px) {
+  .heroselection {
+    background-size: contain; /* Ensure background image does not stretch */
+    height: 60vh; /* Reduce height for mobile */
+  }
+
+  section {
+    height: 60vh; /* Adjust section height */
+  }
+}
+
+/* For screens smaller than 400px */
+@media (max-width: 400px) {
+  .heroselection {
+    background-size: contain; 
+    height: 50vh; /* Adjust height further on very small screens */
+  }
+
+  section {
+    height: 50vh; /* Adjust section height */
+  }
+}

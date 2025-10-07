@@ -1,0 +1,189 @@
+.offering {
+  text-align: center;
+  padding: 5% 0 0 0;
+}
+
+.offering h1 {
+  font-size: 4rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  padding: 30px 0;
+}
+
+.card .images {
+  opacity: 0;
+  visibility: hidden;
+  margin: 18px 0px 0 0;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.card:hover .images {
+  opacity: 1;
+  visibility: visible;
+}
+
+.card img:not(.images) {
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+
+.offering p {
+  font-size: 1.2rem;
+  font-family: "Space Grotesk", sans-serif;
+  max-width: 100%;
+  line-height: 30px;
+  padding: 0px 25%;
+}
+
+.card img {
+  object-fit: contain;
+  max-width: 150px;
+  margin: -45% 0 0 0;
+}
+
+.card {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #FFFFFF !important;
+  border: none !important;
+  box-shadow: 0.5px 0.5px 10px #dedddd;
+  border-radius: 50px;
+  height: 400px;
+}
+
+.card h1 {
+  font-size: 2rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  padding: 0px 20px 30px 20px;
+  line-height: 40px;
+}
+
+button {
+  background-color: #E2661A;
+  color: #fff;
+  border: none;
+  font-size: 0.8rem;
+  font-family: "Albert Sans", sans-serif !important;
+  padding: 10px 20px;
+  margin-bottom: 30px;
+  border-radius: 20px;
+}
+
+.row {
+  margin-top: 3%;
+}
+
+
+
+@media (max-width: 992px) {
+  .offering h1 {
+    font-size: 1rem;
+    padding: 5px 0px;
+    margin: 0px;
+
+  }
+
+  .offering p {
+    font-size: 0.7rem;
+    padding: 0 5%;
+    line-height: 19px;
+  }
+
+  .card {
+    height: 350px;
+  }
+
+  .card h1 {
+    font-size: 1.5rem;
+    padding: 0px;
+  }
+
+  button {
+    font-size: 0.7rem;
+    padding: 8px 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .offering h1 {
+    font-size: 1rem;
+    padding: 5px 0px;
+    margin: 0px;
+  }
+
+  .offering p {
+    font-size: 0.7rem;
+    padding: 0 5%;
+    line-height: 19px;
+  }
+
+  .card {
+    height: 300px;
+  }
+
+  .card img {
+    max-width: 120px;
+    margin: 30px 0 0;
+
+  }
+  .card .images1{
+    margin: -102px 0 0 0;
+  }
+
+  .card h1 {
+    font-size: 1.3rem;
+    padding: 0px;
+  }
+
+  button {
+    font-size: 0.6rem;
+    padding: 6px 14px;
+  }
+}
+
+@media (max-width: 576px) {
+  .offering h1 {
+    font-size: 1rem;
+    padding: 5px 0px;
+    margin: 0px;
+  }
+
+  .offering p {
+    font-size: 0.7rem;
+    padding: 0 5%;
+    line-height: 19px;
+  }
+
+  .card {
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .card img {
+    max-width: 100px;
+    margin: 20px 0 0;
+  }
+
+  .card h1 {
+    font-size: 1.1rem;
+    padding: 0px;
+  }
+
+  button {
+    font-size: 0.5rem;
+    padding: 5px 10px;
+  }
+
+  .row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .col-md-3 {
+    max-width: 70%;
+    margin-bottom: 20px;
+  }
+}

@@ -1,0 +1,169 @@
+.banner {
+  background-image: url(../../../../assets/certifications/badges.png);
+  height: 120vh;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  max-width: 100%;
+  display: flex;
+
+}
+
+section {
+  background-color: #F1F4F8;
+  height: 100vh;
+}
+
+.total-certification {
+  padding: 26.3% 16%;
+  text-align: center;
+}
+
+.total-certification h1 {
+  color: #ffffff;
+  font-size: 5.5rem;
+  font-weight: 500;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.total-certification h3 {
+  color: #FAD02C;
+  font-size: 2.3rem;
+  padding: 20px 0 0 0;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.total-certification p {
+  color: #fff;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.4rem;
+}
+
+.certification-details {
+  padding: 20% 0;
+  max-width: 530px;
+}
+
+.certification-details .certification {
+  color: #E2661A;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.certification-details h1 {
+  color: #111;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 3.4rem;
+  text-wrap: nowrap;
+  font-weight: 400;
+  height: 50px;
+}
+
+.certification-details p {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.2rem;
+  text-wrap: stable;
+  word-spacing: 5px;
+}
+
+/* Media queries for responsiveness */
+
+/* For tablets (landscape and portrait) */
+@media screen and (max-width: 1024px) {
+  .banner {
+    flex-direction: column;
+    height: auto;
+    padding: 5% 5%;
+  }
+  .total-certification {
+    padding: 20% 10%;
+  }
+  .total-certification h1 {
+    font-size: 4rem;
+  }
+  .total-certification h3 {
+    font-size: 2rem;
+  }
+  .total-certification p {
+    font-size: 1.2rem;
+  }
+  .certification-details {
+    padding: 10% 5%;
+    max-width: 100%;
+  }
+  .certification-details h1 {
+    font-size: 2.8rem;
+  }
+  .certification-details p {
+    font-size: 1.1rem;
+  }
+}
+
+/* For mobile devices (small screens) */
+@media screen and (max-width: 768px) {
+  .banner {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 10% 5%;
+    background-position: center left;
+  }
+  .total-certification {
+    padding: 10% 5%;
+  }
+  .total-certification h1 {
+    font-size: 3.5rem;
+  }
+  .total-certification h3 {
+    font-size: 1.8rem;
+  }
+  .total-certification p {
+    font-size: 1rem;
+  }
+  .certification-details {
+    padding: 5% 5%;
+  }
+  .certification-details h1 {
+    font-size: 2.5rem;
+    text-align: center;
+  }
+  .certification-details p {
+    font-size: 1rem;
+    text-align: center;
+  }
+}
+
+/* For extra small devices (phones) */
+@media screen and (max-width: 480px) {
+  .banner {
+    height: auto;
+    padding: 5% 3%;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-position: center left;
+  }
+  .total-certification {
+    padding: 5% 2%;
+  }
+  .total-certification h1 {
+    font-size: 3rem;
+  }
+  .total-certification h3 {
+    font-size: 1.5rem;
+  }
+  .total-certification p {
+    font-size: 0.9rem;
+  }
+  .certification-details {
+    padding: 5% 3%;
+    max-width: 100%;
+  }
+  .certification-details h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  .certification-details p {
+    font-size: 0.9rem;
+    text-align: center;
+  }
+}

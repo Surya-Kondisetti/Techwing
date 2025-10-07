@@ -1,0 +1,19 @@
+<section>
+  <div class="techstarts">
+    <div class="event-images">
+
+      <div class="techstart-image">
+        <div class="techstart-container" [style.backgroundImage]="'url(' + eventData[currentIndex].image + ')'"></div>
+
+
+        <button class="arrow-button left-arrow" (click)="prevImage()">&#8249;</button>
+        <button class="arrow-button right-arrow" (click)="nextImage()">&#8250;</button>
+      </div>
+    </div>
+    <div class="event-description">
+
+      <h1>{{ eventData[currentIndex].title }}</h1>
+      <p>{{ eventData[currentIndex].description }}</p>
+    </div>
+  </div>
+</section>

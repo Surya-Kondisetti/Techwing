@@ -1,0 +1,143 @@
+/* Add smooth scrolling for mobile */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Navbar customization */
+nav {
+  max-width: 100%;
+  margin: 20px 3%;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #0A0C17 0%, #131017 34%, #182226 67%, #1D1C28 100%);
+  border: 0.5px solid #4A4A4A;
+}
+
+a {
+  color: #fff !important;
+}
+
+img {
+  margin: 6px 30px;
+}
+
+li {
+  padding: 10px 20px;
+  color: #FFFFFF;
+}
+
+/* Update the navbar link style */
+li .nav-link {
+  font-family: "Albert Sans", sans-serif !important;
+  font-weight: 300 !important;
+  font-size: 1.09rem;
+  transition: 0.5s;
+}
+
+/* Styling for the button */
+button {
+  background-color: #FAD02C;
+  border: none;
+  padding: 10px 30px;
+  font-size: 0.9rem;
+  border-radius: 20px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+button:active {
+  background-color: #f5c815;
+}
+
+/* Hover effect for nav-link */
+.nav-item .nav-link:hover {
+  color: #FAD02C !important;
+  filter: drop-shadow(2px 2px 10px #FAD02C);
+}
+
+/* Active link highlight */
+.active-link {
+  color: #FAD02C !important;
+  font-weight: 500;
+  filter: drop-shadow(2px 2px 10px #FAD02C);
+}
+
+/* Customize dropdown menu */
+.dropdown-menu {
+  background-color: rgba(26, 26, 39, 0.95);
+  border-radius: 10px;
+  margin: 15px 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.dropdown-item {
+  color: #FFFFFF;
+  font-family: "Albert Sans", sans-serif !important;
+  font-weight: 300;
+  font-size: 1rem;
+  padding: 10px 20px;
+  transition: 0.3s;
+}
+
+.dropdown-item i {
+  padding: 0px 10px;
+}
+
+.dropdown-item:hover {
+  color: #FAD02C;
+  background-color: transparent;
+  filter: drop-shadow(2px 2px 10px #FAD02C);
+}
+
+/* Active link highlight for dropdown */
+.dropdown-item.active-link {
+  color: #FAD02C !important;
+  background-color: transparent;
+  filter: drop-shadow(2px 2px 10px #FAD02C);
+}
+
+/* Media Query adjustments for mobile devices */
+@media (max-width: 768px) {
+  .navbar-nav .nav-link {
+    font-size: 1rem;
+    /* Adjust font size for mobile */
+  }
+
+  .navbar-toggler {
+    z-index: 999;
+    /* Ensure the hamburger is on top */
+  }
+
+  .offcanvas-body {
+    background-color: #131017;
+    /* Background color for offcanvas */
+  }
+
+  .offcanvas-header img {
+    max-width: 60%;
+    /* Reduce logo size in the offcanvas */
+  }
+
+  /* Ensure active links are highlighted in offcanvas */
+  .offcanvas-body .navbar-nav .active-link {
+    color: #FF5733 !important;
+    /* Change to the desired color */
+  }
+
+  nav {
+    margin: 0px;
+    border-radius: 0px;
+    border: none;
+  }
+
+  img {
+    max-width: 30%;
+  }
+
+  .navbar-toggler {
+    max-width: 25%;
+  }
+
+}
+html {
+  scroll-behavior: smooth;
+}

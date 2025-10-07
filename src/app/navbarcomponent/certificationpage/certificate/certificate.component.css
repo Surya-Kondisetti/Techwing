@@ -1,0 +1,143 @@
+/* General Banner Styles */
+.banner {
+  background-image: url('../../../../assets/certifications/background.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  color: #AAB6D1;
+}
+
+.banner h1 {
+  font-size: 3rem;
+  color: #fff;
+  margin-bottom: 20px;
+  font-family: "Space Grotesk", sans-serif;
+  padding: 30px 0;
+}
+
+.banner h1 .highlight {
+  color: #E2661A;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  width: 90%;
+  position: relative;
+  margin-top: 20px;
+}
+
+.card {
+  background: linear-gradient(45deg, #181f2e 0%, #0f131c 100%);
+  padding: 1.5rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+  color: #AAB6D1;
+  width: 200px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  object-fit: contain;
+  max-width: 100%;
+}
+
+.card p {
+  color: #AAB6D1;
+  font-size: 1.1rem;
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  padding: 20px 0px 0 0;
+}
+
+
+@media screen and (max-width: 1024px) {
+  .banner {
+    height: auto;
+    padding: 5% 2%;
+    margin: -42% 0 0 0;
+  }
+  .banner h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+  }
+  .cards-container {
+    gap: 15px;
+    width: 100%;
+    padding: 0 2%;
+  }
+  .card {
+    padding: 1.2rem;
+  }
+  .card p {
+    font-size: 1rem;
+    padding: 15px 0 0 0;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .banner {
+    height: auto;
+    padding: 10% 3%;
+    text-align: center;
+    margin: -42% 0 0 0;
+  }
+  .banner h1 {
+    font-size: 2rem;
+  }
+  .cards-container {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+  .card {
+    width: 70%;
+    margin: 5% auto;
+  }
+  .card p {
+    font-size: 0.95rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .banner {
+    padding: 5% 2%;
+    margin: -42% 0 0 0;
+  }
+  .banner h1 {
+    font-size: 1.8rem;
+  }
+  .cards-container {
+    gap: 10px;
+    width: 100%;
+  }
+  .card {
+    width: 70%;
+    padding: 1rem;
+    margin: 5% auto;
+  }
+  .card img {
+    width: 80%;
+  }
+  .card p {
+    font-size: 0.9rem;
+  }
+}

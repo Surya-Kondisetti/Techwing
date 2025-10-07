@@ -1,0 +1,10 @@
+<section>
+  <div class="container1">
+  </div>
+  <div class="posters">
+    <div *ngFor="let poster of posters" class="poster">
+      <img [src]="poster.image" [alt]="poster.alt">
+      <img [src]="poster.powerImage" alt="" class="power">
+    </div>
+  </div>
+</section>

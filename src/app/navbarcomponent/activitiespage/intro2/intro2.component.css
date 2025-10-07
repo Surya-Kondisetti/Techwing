@@ -1,0 +1,217 @@
+.cards{
+  display: flex;
+  margin: 6% 5%;
+}
+
+.cards .desc{
+  padding: 40px 50px;
+}
+.cards .desc h1{
+  font-size: 3.5rem;
+  font-family: "Space Grotesk", sans-serif;
+  color: #171E2E;
+  font-weight: 500;
+}
+
+.cards .desc span{
+  color: #E2661A;
+}
+.cards .desc h3{
+  font-size: 2rem;
+  font-family: "Space Grotesk", sans-serif;
+  color: #171E2E;
+  padding: 5px 4px;
+}
+.cards .desc p{
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1rem;
+  max-width: 600px;
+  padding: 5px 7px;
+  word-spacing: 5px;
+}
+
+.vidoes video{
+  object-fit: contain;
+  max-width: 70%;
+  border-radius: 20px;
+  margin: 20px 20px;
+  box-shadow: 2px 2px 10px #d8d8d8;
+}
+/* For screens larger than 1200px (default layout) */
+@media (min-width: 1201px) {
+  .cards {
+    display: flex;
+    margin: 6% 5%;
+  }
+
+  .cards .desc {
+    padding: 40px 50px;
+  }
+
+  .cards .desc h1 {
+    font-size: 3.5rem;
+  }
+
+  .cards .desc h3 {
+    font-size: 2rem;
+  }
+
+  .cards .desc p {
+    font-size: 1rem;
+    max-width: 600px;
+  }
+
+  .vidoes video {
+    max-width: 70%;
+    height: auto;
+  }
+}
+
+/* For screens smaller than 1200px */
+@media (max-width: 1200px) {
+  .cards {
+    flex-direction: column;
+    margin: 4% 5%;
+  }
+
+  .cards .desc {
+    padding: 30px 40px;
+  }
+
+  .cards .desc h1 {
+    font-size: 3rem;
+  }
+
+  .cards .desc h3 {
+    font-size: 1.8rem;
+  }
+
+  .cards .desc p {
+    font-size: 1.1rem;
+  }
+
+  .vidoes video {
+    max-width: 80%;
+    height: auto;
+    margin: 20px 0;
+  }
+}
+
+/* For screens smaller than 992px */
+@media (max-width: 992px) {
+  .cards {
+    flex-direction: column;
+    margin: 3% 4%;
+  }
+
+  .cards .desc {
+    padding: 25px 30px;
+  }
+
+  .cards .desc h1 {
+    font-size: 2.5rem;
+  }
+
+  .cards .desc h3 {
+    font-size: 1.6rem;
+  }
+
+  .cards .desc p {
+    font-size: 1rem;
+  }
+
+  .vidoes video {
+    max-width: 85%;
+    margin: 15px 0;
+  }
+}
+
+/* For screens smaller than 768px */
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+    margin: 2% 3%;
+  }
+
+  .cards .desc {
+    padding: 20px 25px;
+  }
+
+  .cards .desc h1 {
+    font-size: 2rem;
+  }
+
+  .cards .desc h3 {
+    font-size: 1.4rem;
+  }
+
+  .cards .desc p {
+    font-size: 0.9rem;
+    max-width: 500px;
+  }
+
+  .vidoes video {
+    max-width: 90%;
+    margin: 12px 0;
+  }
+}
+
+/* For screens smaller than 576px */
+@media (max-width: 576px) {
+  .cards {
+    flex-direction: column;
+    margin: 1% 2%;
+  }
+
+  .cards .desc {
+    padding: 15px 20px;
+  }
+
+  .cards .desc h1 {
+    font-size: 1.8rem;
+  }
+
+  .cards .desc h3 {
+    font-size: 1.2rem;
+  }
+
+  .cards .desc p {
+    font-size: 0.8rem;
+    max-width: 100%;
+  }
+
+  .vidoes video {
+    max-width: 100%;
+    margin: 10px 0;
+  }
+}
+
+/* For screens smaller than 400px */
+@media (max-width: 400px) {
+  .cards {
+    flex-direction: column;
+    margin: 1% 1%;
+  }
+
+  .cards .desc {
+    padding: 10px 15px;
+  }
+
+  .cards .desc h1 {
+    font-size: 1.6rem;
+  }
+
+  .cards .desc h3 {
+    font-size: 1rem;
+  }
+
+  .cards .desc p {
+    font-size: 0.75rem;
+    max-width: 100%;
+  }
+
+  .vidoes video {
+    max-width: 100%;
+    margin: 8px 0;
+  }
+}

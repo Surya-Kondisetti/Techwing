@@ -1,0 +1,48 @@
+<section>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+        <div class="card">
+          <div class="cards">
+            <div class="card-details">
+              <h1>Verify your</h1>
+              <h1 class="certificate">Certificate</h1>
+              <input type="text" placeholder="Enter your Roll Number" [(ngModel)]="searchEmail">
+              <div class="types">
+                <div class="radio-group">
+                  <label class="radio-option">
+                    <input type="radio" name="choice" value="internship" checked (click)="navigateToInternship()" />
+                    <span class="circle"></span>
+                    Internship
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="choice" value="course-completion" (click)="navigateToCertificate()" />
+                    <span class="circle"></span>
+                    Course Completion
+                  </label>
+                </div>
+              </div>
+              <button (click)="fetchPerformerByEmail(searchEmail)">Verify</button>
+              <br>
+              <div class="certification-verification">
+                <a href="#" (click)="showCertificationData($event)">Click here to verify Certification</a>
+                <div class="verification-data" *ngIf="showData">
+                  <a href="https://www.certiport.com/portal/pages/credentialverification.aspx">
+                    <h3>Verify AWS Certification <i class="fa-solid fa-arrow-right"></i></h3>
+                  </a>
+                  <a href="https://cp.certmetrics.com/amazon/en/public/verify/credential">
+                    <h3>Verify Java Certification <i class="fa-solid fa-arrow-right"></i></h3>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="card-image">
+              <img src="../../../../assets/svg/cerification.png" alt="logo">
+              <div id="lottie-container"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

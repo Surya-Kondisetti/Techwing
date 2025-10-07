@@ -1,0 +1,280 @@
+section {
+  margin: 10% 0;
+}
+
+.card {
+  background-color: #fff;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0.5px 0.5px 5px #bfbebe;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  margin: 5% 5%
+}
+
+.card .card-image img {
+  object-fit: contain;
+  max-width: 80%;
+}
+
+.card .card-details{
+   padding: 5% 5%;
+}
+.card .card-details h1{
+  font-size: 2.6rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  line-height: 45px;
+}
+
+.card .card-details .certificate{
+  color: #E2661A;
+  font-size: 3.5rem;
+}
+
+.card .card-details input{
+  height: 40px;
+  width: 450px;
+  background-color: #F1F4F8;
+  border: none;
+  border-radius: 5px;
+}
+
+.card .card-details input::placeholder{
+  color: #35486F;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 300;
+  padding: 0px 20px;
+  opacity: 10;
+}
+
+.card .card-details button{
+  color: #fff;
+  background-color: #E2661A;
+  font-family: "Space Grotesk", sans-serif;
+  margin: 20px 0px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  padding: 10px 20px;
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin: 30px 0 10px 0;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-family: Arial, sans-serif;
+}
+
+.radio-option input[type="radio"] {
+  display: none;
+}
+
+.radio-option .circle {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #2b3a55;
+  border-radius: 50%;
+  margin-right: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.radio-option .circle::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background-color: #f06822;
+  padding: 0px 3px;
+  border-radius: 50%;
+  display: none;
+}
+
+.radio-option input[type="radio"]:checked + .circle::after {
+  display: block;
+}
+
+#lottie-container {
+  width: 650px;
+  height: 650px;
+  margin: 0 auto;
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 70%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+
+.certification-verification a {
+  color: #E2661A;
+  text-decoration: none;
+  cursor: pointer;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.verification-data {
+  margin-top: 20px;
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(205, 204, 204, 0.1);
+}
+
+.verification-data h3 {
+  color: #333;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.verification-data p {
+  color: #555;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+
+.collapse{
+  max-width: 300px !important;
+}
+i{
+  padding-left: 2px;
+}
+/* Responsive Design */
+
+/* General responsive adjustments for tablets and smaller screens */
+@media screen and (max-width: 1200px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+    margin: 5% 2%;
+  }
+
+  .card {
+    margin: 30% 0px 0px 0px;
+  }
+
+  .card .card-image {
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .card .card-image img {
+    max-width: 60%;
+    height: auto;
+  }
+
+  #lottie-container {
+    width: 600px;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+  }
+
+  .card .card-details {
+    text-align: center;
+    width: 90%;
+  }
+
+  .card .card-details input {
+    width: 80%;
+    margin: 10px auto;
+  }
+}
+
+/* Hide image and Lottie for screens 912px or smaller (Surface Pro 7 and smaller devices) */
+@media screen and (max-width: 912px) {
+  .card {
+    margin: 30% 0px 0px 0px;
+  }
+
+  .card .card-image {
+    display: none; /* Hide the image container */
+  }
+
+  #lottie-container {
+    display: none; /* Hide the Lottie animation */
+  }
+
+  .card .card-details {
+    text-align: center;
+    width: 95%;
+  }
+
+  .card .card-details h1 {
+    font-size: 2rem;
+    line-height: 35px;
+  }
+
+  .card .card-details .certificate {
+    font-size: 2.5rem;
+  }
+
+  .card .card-details input {
+    width: 90%;
+    font-size: 1rem;
+    margin: 10px auto;
+  }
+
+  .radio-group {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .radio-option {
+    font-size: 0.9rem;
+  }
+}
+
+/* Further adjustments for mobile screens 480px or smaller */
+@media screen and (max-width: 480px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+    margin: 5%;
+  }
+
+  .card {
+    margin: 30% 0px 0px 0px;
+  }
+
+  .card .card-image {
+    display: none; /* Hide the image container */
+  }
+
+  #lottie-container {
+    display: none; /* Hide the Lottie animation */
+  }
+
+  .card .card-details h1 {
+    font-size: 1.8rem;
+  }
+
+  .card .card-details .certificate {
+    font-size: 2rem;
+  }
+
+  .card .card-details input {
+    width: 100%;
+    height: 35px;
+    font-size: 0.9rem;
+    margin: 10px auto;
+  }
+
+  .card .card-details button {
+    width: 80%;
+    font-size: 0.8rem;
+    padding: 8px 16px;
+  }
+}

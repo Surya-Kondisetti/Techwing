@@ -1,0 +1,247 @@
+.container1 {
+  background: linear-gradient(to right, black, grey);
+}
+
+.row {
+  margin: 0;
+}
+.card1 img {
+  object-fit: contain;
+  width: 25%;
+  margin: 3% 38%;
+}
+.card1 .card-title {
+  background: #111;
+}
+.card1 .card-title .card-description {
+  background: linear-gradient(90deg, #000000, #737373);
+}
+.card1 .card-title .card-description .title {
+  color: #ffd700;
+  font-weight: 500;
+  font-size: 1.4rem;
+  padding: 2% 0 0 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  letter-spacing: 2.6px;
+  text-align: center;
+}
+.card1 .card-title .card-description .name {
+  text-align: center;
+  font-size: 3.5em;
+  -webkit-text-stroke: 1px #111;
+  -webkit-text-fill-color: #ffd700;
+  font-weight: 800;
+  padding: 4% 0 5px 0;
+  text-transform: uppercase;
+}
+.card1 .card-title .card-description .subbar {
+  display: flex;
+}
+.card1 .card-title .card-description .bar1 {
+  width: 850px;
+  background-color: #ffd700;
+  height: 6px;
+}
+.card1 .card-title .card-description .bar2 {
+  width: 850px;
+  background-color: #e5671a;
+  height: 6px;
+}
+
+.card1 .card-title .card-description .subbar1 {
+  display: flex;
+}
+.card1 .card-title .card-description .bar3 {
+  width: 850px;
+  background-color: #ffd700;
+  height: 8px;
+}
+.card1 .card-title .card-description .bar4 {
+  width: 850px;
+  background-color: #e5671a;
+  height: 8px;
+}
+.card1 .card-title .subbar {
+  display: flex;
+}
+.card1 .card-title .bar1 {
+  width: 850px;
+  background-color: #ffd700;
+  height: 6px;
+}
+.card1 .card-title .bar2 {
+  width: 850px;
+  background-color: #e5671a;
+  height: 6px;
+}
+.card1 .card-title .card-description .bar {
+  width: 50%;
+  background-color: #bbd5d3;
+  margin: 0 30% 20px 25%;
+  border-style: dashed;
+  text-align: center;
+}
+.card1 .card-title .card-description .information {
+  color: #ffffff;
+  max-width: 98%;
+  margin: 0 4%;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 20px 0 0 0;
+  line-height: 30px;
+  text-align: center;
+}
+.card1 .card-title .card-description .thanking {
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 30px;
+  text-align: center;
+}
+.card1 .card-title .card-description .details {
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  padding: 3% 8%;
+}
+.card1 .card-title .card-description .details .userdetails {
+  padding: 4% 0 0 0;
+}
+.card1 .card-title .card-description .details .userdetails h1 {
+  font-weight: 500;
+}
+.card1 .card-title .card-description .details .userdetails h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.card1 .card-title .card-description .details .signature {
+  text-align: center;
+}
+.card1 .card-title .card-description .details .signature img {
+  width: 150px;
+  object-fit: contain;
+  margin: 0px 10px;
+}
+.card1 .card-title .card-description .details .signature h2 {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0;
+}
+.card1 .card-title .card-description .details .signature h3 {
+  margin: 0;
+  font-weight: 500;
+}
+
+.print {
+  background-color: #fff;
+}
+
+button {
+  background-color: rgb(73, 179, 221);
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  margin: 0 45% 2%;
+  box-shadow: 4px 4px 4px 4px black;
+  transition: 560ms;
+}
+button:hover {
+  background-color: black;
+}
+
+@media (max-width: 768px) {
+  button {
+    margin: 0 0 0 30%;
+  }
+  .card1 .card-title .card-description .title {
+    font-size: 1.1rem;
+    padding: 20px 0 0 0;
+  }
+
+  .card1 .card-title .card-description .name {
+    font-size: 2.5em;
+    padding: 10px 0 0 0;
+  }
+
+  .card1 .card-title .card-description .information {
+    font-size: 13px;
+    margin: 10px;
+  }
+  .card1 .card-title .card-description .thanking {
+    font-size: 11px;
+  }
+  .card1 .card-title .card-description .details .userdetails h1 {
+    font-size: 0.8rem;
+    margin: 0;
+  }
+  .card1 .card-title .card-description .details .userdetails h3 {
+    margin: 0;
+    font-size: 0.8rem;
+  }
+  .card1 .card-title .card-description .details .signature img {
+    width: 80px;
+  }
+  .card1 .card-title .card-description .details .signature h2 {
+    font-size: 0.6rem;
+    letter-spacing: 0rem;
+  }
+  .card1 .card-title .card-description .details .signature h3 {
+    font-size: 0.6rem;
+  }
+}
+
+@media print {
+  .print-only {
+    display: none;
+  }
+
+  .row {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .right img {
+    max-width: 100%;
+  }
+  .card1 .card-title .card-description .details{
+   padding: 0 3%;
+  }
+
+
+  .card1 .card-title .card-description .details .userdetails h1 {
+    font-size: 1rem;
+    margin: 0;
+    padding: 0;
+  }
+  .card1 .card-title .card-description .details .userdetails h3 {
+    padding: 0;
+    margin: 0;
+    font-size: 1rem;
+  }
+
+  .card1 .card-title .card-description .details .signature img {
+    margin: 0;
+    padding: 0;
+
+  }
+  .card1 .card-title .card-description .details .signature h2 {
+    font-size: 1rem;
+    padding: 0;
+    margin: 0;
+  }
+  .card1 .card-title .card-description .details .signature h3 {
+    font-size: 1rem;
+    padding: 0;
+    margin: 0;
+  }
+
+}
+
+@page {
+  size: landscape;
+}

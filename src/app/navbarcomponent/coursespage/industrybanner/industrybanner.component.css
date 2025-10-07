@@ -1,0 +1,182 @@
+.industrybanner {
+  background-image: url(../../../../assets/combos/Group99.png);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 130vh;
+  max-width: 100%;
+}
+
+.industry-title {
+  padding: 10% 20%;
+  text-align: center;
+}
+
+.industry-title h1 {
+  color: #fff;
+  font-size: 3.8rem;
+  font-weight: 400;
+  line-height: 50px;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.industry-title .techno {
+  color: #E2661A;
+}
+
+.solocourses1 {
+  margin: -8% 6% 0% -1.3%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.solocourses2 {
+  margin: -3.5% 0% 0% 8.3%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.course {
+  position: relative;
+  width: 260px;
+  height: 260px;
+  margin: 0px -15px 0px 0px;
+  perspective: 1000px;
+}
+
+.course-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.6s ease;
+}
+
+.course:hover .course-inner {
+  transform: rotateY(180deg);
+}
+
+.course-front,
+.course-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+}
+
+.course-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.course-back {
+  background-image: url(../../../../assets/combos/RedHat3.png);
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #AAB6D1;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 300;
+  transform: rotateY(180deg);
+}
+
+p {
+  max-width: 200px;
+  text-align: center;
+  line-height: 30px;
+}
+
+
+@media (max-width: 992px) {
+  .industrybanner {
+    height: 100%;
+    margin-top: 18%;
+  }
+
+  .industry-title {
+    padding: 4% 4%;
+  }
+
+  .industry-title h1 {
+    font-size: 0.8rem;
+    line-height: 40px;
+    margin: 0px;
+  }
+
+  .course {
+    width: 180px;
+    height: 180px;
+    margin-right: 0px;
+  }
+
+  .course-back {
+    font-size: 1.2rem;
+  }
+
+  .solocourses1 {
+    margin: 0px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+  }
+
+  .solocourses2 {
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin: -4px 0px;
+    padding: 9px 0px;
+  }
+
+  .course-back p {
+    font-size: 0.5rem;
+    line-height: 10px;
+  }
+  .course-back{
+    background-position: center center;
+    background-size: cover;
+  }
+}
+
+
+@media (max-width: 1200px) {
+  .industry-title {
+    padding: 4% 4%;
+  }
+
+  .industry-title h1 {
+    font-size: 0.8rem;
+    line-height: 30px;
+  }
+
+  .course {
+    width: 71px;
+    height: 71px;
+    margin-right: 0px;
+  }
+
+  .course-back {
+    font-size: 1rem;
+  }
+
+  .industrybanner {
+    background-size: auto;
+    background-repeat: repeat;
+  }
+
+  .course-back p {
+    font-size: 0.5rem;
+    line-height: 10px;
+  }
+  .course-back{
+    background-position: center center;
+    background-size: cover;
+  }
+}

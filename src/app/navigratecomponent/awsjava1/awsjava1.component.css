@@ -1,0 +1,60 @@
+section {
+  background-color: #fff;
+}
+
+.header {
+  display: flex;
+  padding: 12% 15% 0% 15%;
+}
+
+.header-details {
+  font-family: "Space Grotesk", sans-serif;
+  padding: 2% 0 0 14%;
+}
+
+.header-details h3{
+  color: #35486F;
+  font-size: 1.4rem;
+  font-weight: 300;
+}
+.header-details h1{
+  color: #E2661A;
+  font-size: 3rem;
+  font-weight: 500;
+  padding: 5px 0;
+  font-family: "Space Grotesk", sans-serif;
+}
+.header-details h2{
+  color: #E2661A;
+  font-size: 1.5rem;
+  font-family: "Space Grotesk", sans-serif;
+}
+.header-details span{
+  padding: 0px 18px;
+}
+.header-details p{
+  font-size: 1.1rem;
+  font-weight: 400;
+  padding-bottom: 30px;
+}
+
+.header-details .buttons .register{
+  margin: 0px 40px 0px 0px;
+  color: #fff;
+  background-color: #E2661A;
+  border: none;
+  padding: 10px 20px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  border-radius: 20px;
+}
+
+.header-details .buttons .catalouge{
+  background-color: #fff;
+  color: #E2661A;
+  border-color: #E2661A;
+  padding: 10px 20px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  border-radius: 20px;
+}

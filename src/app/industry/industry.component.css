@@ -1,0 +1,64 @@
+.industry {
+  background-position: center center;
+  background-size: cover;
+  height: 100vh;
+  margin: 10% 0;
+  padding: 23px 0px;
+  background-image: url(../../assets/outfits/rectangle2.png);
+  background-repeat: no-repeat;
+  text-align: center;
+  max-width: 100%;
+}
+
+.industry h1 {
+  color: #fff;
+  font-size: 3rem;
+  font-family: "Space Grotesk", sans-serif;
+  padding: 60px 0px 0 0;
+  font-weight: 400;
+}
+
+.industry span {
+  color: #E2661A;
+}
+
+/* Media Query for screens 1200px and below (Large tablets and small laptops) */
+@media (max-width: 1200px) {
+  .industry {
+    height: 80vh;
+    padding: 20px 0;
+    background-size: contain;
+  }
+
+  .industry h1 {
+    font-size: 2.5rem;
+    padding: 50px 0 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .industry {
+    height: 70vh;
+    padding: 15px 0;
+    background-size: cover;
+  }
+
+  .industry h1 {
+    font-size: 2rem;
+    padding: 40px 0 0;
+  }
+}
+
+/* Media Query for screens 480px and below (Mobile phones) */
+@media (max-width: 480px) {
+  .industry {
+    height: 24vh;
+    padding: 10px 0;
+    background-size: cover;
+  }
+
+  .industry h1 {
+    font-size: 0.8rem;
+    padding: 3px 0 0;
+  }
+}

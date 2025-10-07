@@ -1,0 +1,82 @@
+
+.banner{
+  background-image: url(../../../../assets/placements/banner.png);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  max-width: 100%;
+  height: 140vh;
+  padding: 20px 0 0 0;
+}
+.banner-descr{
+  padding: 25% 8%;
+}
+.banner-descr h1{
+  font-size: 3rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 300;
+  color: #111;
+}
+.banner-descr span{
+  color: #E2661A;
+  font-size: 4rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+}
+.banner-descr h3{
+  padding: 10px;
+  font-size: 4rem;
+  font-family: "Space Grotesk", sans-serif;
+  max-width: 400px;
+  line-height: 60px;
+  font-weight: 300;
+}
+/* Media Query for Tablets and Smaller Screens */
+@media screen and (max-width: 768px) {
+  .banner-descr {
+    padding: 20% 5%;
+  }
+
+  .banner-descr h1 {
+    font-size: 2.5rem;
+  }
+
+  .banner-descr span {
+    font-size: 3.5rem;
+  }
+
+  .banner-descr h3 {
+    font-size: 3.5rem;
+    max-width: 100%;
+    line-height: 50px;
+  }
+
+  .banner {
+    height: 100vh;
+  }
+}
+
+/* Media Query for Mobile Devices */
+@media screen and (max-width: 480px) {
+  .banner-descr {
+    padding: 15% 3%;
+  }
+
+  .banner-descr h1 {
+    font-size: 1rem;
+  }
+
+  .banner-descr span {
+    font-size: 1rem;
+  }
+
+  .banner-descr h3 {
+    font-size: 1rem;
+    line-height: 45px;
+  }
+
+  .banner {
+    margin: 20% 0 5% 0;
+    height: 37vh;
+  }
+}

@@ -1,0 +1,20 @@
+<section>
+  <h1 class="team"><span>Together </span>we are</h1>
+  <div class="container">
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <p>At TechWing, we build success together by fostering collaboration, innovation, and expertise. Our team is
+        dedicated to delivering the best solutions for every challenge.</p>
+      <div class="col" *ngFor="let team of teamsmembers">
+        <div class="card">
+          <div class="card-image">
+            <img [src]="team.src" [alt]="team.alt">
+          </div>
+          <div class="card-description">
+            <h1>{{ team.name }}</h1>
+            <p>{{ team.role }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

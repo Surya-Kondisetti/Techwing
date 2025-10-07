@@ -1,0 +1,22 @@
+<section>
+  <div class="container">
+    <div class="row row-cols-1 row-cols-md-2 g-4">
+      <div class="col" *ngFor="let placed of placements">
+        <div class="card">
+          <div class="card-content">
+            <img [src]="placed.src" [alt]="placed.alt">
+            <div class="card-user">
+              <div class="details">
+                <h1><span>{{ placed.title }} </span> LPA</h1>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="sphere">
+          <h1>{{ placed.totalprice }}</h1>
+          <p>Selections</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

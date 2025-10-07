@@ -1,0 +1,425 @@
+/* General Styles */
+.trainee-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+}
+
+.container {
+  background-image: url(../../assets/recordresumes/trainee.png);
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  padding: 20px 0;
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.container h1 {
+  color: #000000;
+  text-align: center;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 2.5rem;
+  padding-top: 60px;
+  margin-bottom: 20px;
+}
+
+.container h1 span {
+  color: #e2661a;
+}
+
+/* Content Section */
+.trainee-content {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+/* Description Section */
+.trainee-desc {
+  max-width: 40%;
+  text-align: left;
+}
+
+.trainee-desc .quote {
+  background: #f1f4f8;
+  padding: 8% 20% 10% 20px;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-family: "Space Grotesk", sans-serif;
+  color: #333;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.trainee-desc .quote p {
+  max-width: 80%;
+}
+
+.doublequotes {
+  margin: -33% 0 0 0;
+}
+
+.placement {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.placement h2 {
+  color: #e2661a;
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+
+.placement h3 {
+  font-size: 1.6rem;
+  color: #555;
+}
+
+.placement img {
+  object-fit: contain;
+  max-width: 100%;
+  margin: 10px 0px 0px 20%;
+}
+
+.placement span {
+  color: #e2661a;
+}
+
+.placement p {
+  font-size: 3rem;
+  font-family: "Space Grotesk", sans-serif;
+  padding: 35px 0 0 20px;
+  display: flex;
+  margin: 10px -13px;
+}
+
+.users {
+  margin-top: -78%;
+  margin-left: 60%;
+  object-fit: contain;
+  max-width: 38%;
+}
+
+/* Video Section */
+.trainee-video {
+  max-width: 40%;
+}
+
+.trainee-video video {
+  width: 100%;
+  margin: 1% 0 0 8%;
+  border-radius: 10px;
+  border: 2px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Dots Section */
+.dots {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.dots span {
+  width: 8px;
+  height: 8px;
+  background-color: #ccc;
+  border-radius: 50%;
+  margin: 0 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dots span.active {
+  background-color: #000;
+}
+
+
+@media (max-width: 480px) {
+  .container {
+    height: auto;
+    padding: 15px;
+  }
+
+  .container h1 {
+    font-size: 1.2rem;
+    padding-top: 30px;
+    padding-bottom: 40px;
+  }
+
+  .trainee-content {
+    flex-direction: column;
+    padding: 10px;
+    align-items: center;
+  }
+
+  .trainee-desc,
+  .trainee-video {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .trainee-desc .quote {
+    padding: 6% 15% 8% 15px;
+    font-size: 1rem;
+  }
+
+  .placement p {
+    font-size: 1.2rem;
+    display: flex;
+    margin: 10px -13px;
+  }
+
+  .placement .users {
+    max-width: 100%;
+    height: 100px;
+  }
+
+  /* .users {
+    margin-top: -175%;
+    margin-left: 62%;
+  } */
+
+  .trainee-video video {
+    margin: 10px 0;
+  }
+
+  .dots span {
+    width: 6px;
+    height: 6px;
+  }
+
+  .doublequotes {
+    margin: -29% 0 0 0;
+    max-width: 50px;
+  }
+
+  .trainee-desc .quote p {
+    max-width: 80%;
+    font-size: 0.9rem;
+  }
+
+  .placement {
+    margin-top: 20px;
+    justify-content: center;
+  }
+
+
+  /* For Tablets (Portrait and Landscape) */
+  @media (max-width: 768px) {
+    .container {
+      height: auto;
+      padding: 20px;
+    }
+
+    .container h1 {
+      font-size: 1.2rem;
+      padding-bottom: 40px;
+    }
+
+    .trainee-content {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .trainee-desc,
+    .trainee-video {
+      max-width: 90%;
+    }
+
+    .trainee-desc .quote {
+      padding: 6% 10% 8% 10px;
+      font-size: 1rem;
+    }
+
+    .placement p {
+      font-size: 1.2rem;
+      display: flex;
+      margin: 10px -13px;
+    }
+
+    .users {
+      margin-top: -148%;
+      margin-left: 62%;
+      max-width: 45%;
+    }
+
+    .trainee-video video {
+      margin: 10px 0;
+    }
+
+    .dots span {
+      width: 7px;
+      height: 7px;
+    }
+
+    .doublequotes {
+      margin: -29% 0 0 0;
+      max-width: 50px;
+    }
+
+    .trainee-desc .quote p {
+      max-width: 80%;
+      font-size: 0.9rem;
+    }
+
+    .placement {
+      margin-top: 20px;
+      justify-content: center;
+    }
+
+    .placement img {
+      margin: 0px;
+      max-width: 31%;
+    }
+
+
+
+  }
+
+  /* For Medium Devices (Laptops and Small Desktops) */
+  @media (max-width: 1024px) {
+    .container {
+      height: auto;
+      padding: 30px;
+    }
+
+    .container h1 {
+      font-size: 1.2rem;
+      padding-bottom: 40px;
+    }
+
+    .trainee-content {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .trainee-desc,
+    .trainee-video {
+      max-width: 90%;
+    }
+
+    .trainee-desc .quote {
+      font-size: 1rem;
+    }
+
+    .placement p {
+      font-size: 1.2rem;
+      display: flex;
+      margin: 10px -13px;
+    }
+
+    .placement img {
+      margin: 0px;
+      max-width: 31%;
+    }
+
+    .users {
+      margin-top: -148%;
+      margin-left: 62%;
+      max-width: 45%;
+    }
+
+    .trainee-video video {
+      margin: 15px 0;
+    }
+
+    .dots span {
+      width: 7px;
+      height: 7px;
+    }
+
+    .doublequotes {
+      margin: -29% 0 0 0;
+      max-width: 50px;
+    }
+
+    .trainee-desc .quote p {
+      max-width: 80%;
+      font-size: 0.9rem;
+    }
+
+    .placement {
+      margin-top: 20px;
+      justify-content: center;
+    }
+
+
+
+  }
+
+  /* For Large Desktops */
+  @media (min-width: 1200px) {
+    .container {
+      padding: 40px 40px 0 40px;
+    }
+
+    .container h1 {
+      font-size: 1.2rem;
+      padding-bottom: 40px;
+    }
+
+    .trainee-content {
+      flex-direction: row;
+      justify-content: space-between;
+    }
+
+    .trainee-desc,
+    .trainee-video {
+      max-width: 45%;
+    }
+
+    .trainee-desc .quote {
+      padding: 8% 20% 10% 20px;
+    }
+
+    .placement p {
+      font-size: 1.2rem;
+      display: flex;
+      margin: 10px -13px;
+    }
+
+    .placement img {
+      margin: 0px;
+      max-width: 31%;
+    }
+
+    .users {
+      margin-top: -148%;
+      margin-left: 62%;
+      max-width: 45%;
+    }
+
+    .trainee-video video {
+      margin: 1% 0 0 8%;
+    }
+
+    .dots span {
+      width: 8px;
+      height: 8px;
+    }
+
+    .doublequotes {
+      margin: -29% 0 0 0;
+      max-width: 50px;
+    }
+
+    .trainee-desc .quote p {
+      max-width: 80%;
+      font-size: 0.9rem;
+    }
+
+    .placement {
+      margin-top: 20px;
+      justify-content: center;
+    }
+
+  }
+}

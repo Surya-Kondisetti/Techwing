@@ -1,0 +1,161 @@
+.banner {
+  background-image: url(../../../../assets/team/teambanner.jpg);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  max-width: 100%;
+  height: 80vh;
+  margin-top: 105px;
+  display: flex;
+}
+.banner img{
+  object-fit: contain;
+  max-width: 105.7%;
+  margin: 0px 12%;
+}
+.banner .ceo-details a{
+  background-color: #FAD02C;
+  color: #000000;
+  text-decoration: none;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 2.5rem;
+  text-wrap: nowrap;
+  border-radius: 50px;
+  padding: 10px 20px;
+  font-weight: 600;
+}
+
+.ceo-details{
+  padding: 28% 6% 0 0;
+}
+
+.ceo-details a{
+  text-wrap: nowrap;
+}
+
+.ceo-details p{
+  padding: 15% 20px 0px 20px;
+  font-size: 2.2rem;
+  font-weight: 700;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+/* For screens smaller than 1200px */
+@media (max-width: 1200px) {
+  .banner {
+    flex-direction: column-reverse;
+    align-items: center;
+    height: auto;
+    margin-top: 80px;
+  }
+
+  .banner img {
+    max-width: 90%;
+    margin: 20px 0;
+  }
+
+  .ceo-details {
+    padding: 5% 0;
+    text-align: center;
+  }
+
+  .banner .ceo-details a {
+    font-size: 2rem;
+    padding: 8px 15px;
+  }
+
+  .ceo-details p {
+    font-size: 1.8rem;
+    padding: 10px 20px 0;
+  }
+  .ceo-details{
+    margin: 30% 0px 0px 0px;
+  }
+}
+
+/* For screens smaller than 992px */
+@media (max-width: 992px) {
+  .banner {
+    margin-top: 60px;
+  }
+
+  .banner img {
+    max-width: 85%;
+  }
+
+  .banner .ceo-details a {
+    font-size: 1.8rem;
+  }
+
+  .ceo-details p {
+    font-size: 1.5rem;
+  }
+  .ceo-details{
+    margin: 30% 0px 0px 0px;
+  }
+}
+
+/* For screens smaller than 768px */
+@media (max-width: 768px) {
+  .banner {
+    margin-top: 40px;
+  }
+
+  .banner img {
+    max-width: 80%;
+  }
+
+  .banner .ceo-details a {
+    font-size: 1.6rem;
+    padding: 6px 12px;
+  }
+
+  .ceo-details p {
+    font-size: 1.3rem;
+  }
+  .ceo-details{
+    margin: 30% 0px 0px 0px;
+  }
+}
+
+/* For screens smaller than 576px */
+@media (max-width: 576px) {
+  .banner {
+    margin-top: 20px;
+  }
+
+  .banner img {
+    max-width: 75%;
+  }
+
+  .banner .ceo-details a {
+    font-size: 1.4rem;
+    padding: 5px 10px;
+  }
+
+  .ceo-details p {
+    font-size: 1.2rem;
+  }
+  .ceo-details{
+    margin: 30% 0px 0px 0px;
+  }
+}
+
+/* For screens smaller than 400px */
+@media (max-width: 400px) {
+  .banner img {
+    max-width: 90%;
+  }
+
+  .banner .ceo-details a {
+    font-size: 1.2rem;
+    padding: 4px 8px;
+  }
+
+  .ceo-details p {
+    font-size: 1rem;
+  }
+  .ceo-details{
+    margin: 30% 0px 0px 0px;
+  }
+}

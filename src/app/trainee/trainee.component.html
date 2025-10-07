@@ -1,0 +1,25 @@
+<section class="trainee-section">
+  <div class="container">
+    <h1>What our Top <span>trainees</span> say</h1>
+    <div class="trainee-content">
+      <div class="trainee-desc">
+        <div class="quote">
+          <img src="../../assets/companies/‘‘.png" alt="" class="doublequotes" />
+          <p>{{ currentTestimonial.quote }}</p>
+        </div>
+        <div class="placement">
+          <img [src]="currentTestimonial.companyLogo" alt="Company Logo" />
+          <p><span>{{ currentTestimonial.salary }}</span> Lpa</p>
+        </div>
+        <img [src]="currentTestimonial.userImage" alt="User Image" class="users"/>
+      </div>
+      <div class="trainee-video">
+        <video [src]="currentTestimonial.videoSrc" [autoplay]="true" [muted]="true" [loop]="true" controls></video>
+      </div>
+    </div>
+    <div class="dots">
+      <span *ngFor="let testimonial of testimonials; let i = index" [class.active]="i === currentIndex"
+        (click)="changeTestimonial(i)"></span>
+    </div>
+  </div>
+</section>

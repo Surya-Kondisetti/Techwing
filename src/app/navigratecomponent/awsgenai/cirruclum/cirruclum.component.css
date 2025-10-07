@@ -1,0 +1,23 @@
+section h1 {
+  text-align: center;
+  color: #35486F;
+  font-family: "Space Grotesk", sans-serif;
+  padding: 5% 0;
+  font-size: 2.6rem;
+  font-weight: 500;
+}
+
+section span {
+  color: #E2661A;
+}
+
+.content{
+  text-align: center;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.2rem;
+  margin: 0 25%;
+  color: #171E2E;
+}
+li{
+  padding: 20px 0;
+}

@@ -1,0 +1,52 @@
+<div #pdfElement class="print-section" style="margin: 4px 0 0 0" oncontextmenu="return false">
+  <div class="row">
+    <div class="card1 justify-content-center" style="margin-bottom: 3rem">
+      <div class="card-title">
+        <div class="subbar">
+          <div class="bar1"></div>
+          <div class="bar2"></div>
+        </div>
+        <img src="../../assets/navbarLo/logo.png" alt="logo" />
+        <div class="card-description">
+          <div class="subbar">
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+          </div>
+          <ng-container *ngIf="performer; else noData">
+            <h1 class="title">CERTIFICATE OF COMPLETION</h1>
+            <h3 class="name">{{ performer.name }}</h3>
+            <p class="bar"></p>
+            <p class="information">
+              This is to certify that Mr/Ms {{ performer.name }} has successfully completed {{ performer.course }} with TECHWING from 02-11-2023 to 10-02-2024. During the period, the trainee gained practical hands-on programming and logical thinking programming. He/She has shown a great amount of interest and certified mastery.
+            </p>
+            <p class="thanking">
+              We found his performance and conduct satisfactory.
+            </p>
+            <div class="details">
+              <div class="userdetails">
+                <h1>CERTIFICATE ID</h1>
+                <h3 style="text-align: center">{{ performer.tecid }}</h3>
+              </div>
+              <div class="signature">
+                <img src="../../assets/sign.jpg" alt="sign" />
+                <h2>CVS ANIRUDH GOUR</h2>
+                <h3>Founder & CEO</h3>
+                <h3>TECHWING</h3>
+              </div>
+            </div>
+          </ng-container>
+          <div class="subbar1">
+            <div class="bar3"></div>
+            <div class="bar4"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<ng-template #noData>
+  <p style="color: #fff">No data available.</p>
+</ng-template>
+
+<button (click)="printSection()" class="print-only shadow-lg">Print Section</button>

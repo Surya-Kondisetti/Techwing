@@ -1,0 +1,12 @@
+<section>
+
+  <div class="banner">
+    <h1>Our <span class="highlight">Offerings</span></h1>
+    <div class="cards-container">
+      <div class="card" *ngFor="let offering of offerings">
+        <img [src]="offering.image" [alt]="offering.name">
+        <p>{{ offering.name }}</p>
+      </div>
+    </div>
+  </div>
+</section>

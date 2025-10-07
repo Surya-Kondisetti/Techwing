@@ -1,0 +1,30 @@
+<section>
+  <div class="banner-slider">
+    <!-- Slides -->
+    <div
+      class="slide"
+      *ngFor="let slide of slides; let i = index"
+      [class.active]="i === currentSlide"
+    >
+      <div class="bannner">
+        <div class="banner-description">
+          <h1>{{ slide.title }} <span>{{ slide.highlight }}</span></h1>
+          <p>{{ slide.description }}</p>
+        </div>
+        <div class="banner-image">
+          <img [src]="slide.image" [alt]="slide.title" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Side Dots -->
+    <div class="side-dots">
+      <div
+        *ngFor="let slide of slides; let i = index"
+        class="dot"
+        [class.active]="i === currentSlide"
+        (click)="goToSlide(i)"
+      ></div>
+    </div>
+  </div>
+</section>

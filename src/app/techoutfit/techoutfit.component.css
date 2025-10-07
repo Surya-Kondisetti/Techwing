@@ -1,0 +1,185 @@
+section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 50px;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.details {
+  max-width: 60%;
+  padding: 15% 7% 0 10%;
+}
+
+.details h1 {
+  font-size: 3.5rem;
+  color: #092a5e;
+  margin-bottom: 20px;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.details blockquote {
+  color: #3d3d3d;
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 10px;
+  text-indent: 60px;
+  max-width: 520px;
+  padding-top: 20px;
+}
+
+.details button {
+  background-color: #E2661A;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 20px;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+  margin-left: 55%;
+}
+
+.details button:hover {
+  background-color: #e65c00;
+}
+
+.tshirt {
+  position: relative;
+  max-width: 40%;
+}
+
+.image-container img {
+  object-fit: contain;
+  max-width: 110%;
+  height: auto;
+  margin-left: -25%;
+}
+
+
+@media screen and (max-width: 1024px) {
+  section {
+    align-items: center;
+    padding: 30px;
+  }
+
+  .details {
+    max-width: 80%;
+    padding: 5% 10%;
+    justify-content: center;
+    text-align: center;
+
+  }
+
+  .details h1 {
+    font-size: 2.5rem;
+  }
+
+  .details blockquote {
+    font-size: 1.1rem;
+    text-indent: 20px;
+  }
+
+  .details button {
+    margin-left: 0;
+    padding: 12px 30px;
+  }
+
+  .tshirt {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+    height: auto;
+    margin: 0;
+  }
+
+  .image-container img {
+    object-fit: contain;
+    /* max-width: 80%; */
+    height: auto;
+  }
+}
+
+
+
+@media screen and (max-width: 600px) {
+  section {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .details {
+    max-width: 90%;
+    padding: 5% 5%;
+    text-align: center;
+  }
+
+  .details h1 {
+    font-size: 2rem;
+  }
+
+  .details blockquote {
+    font-size: 1rem;
+    text-indent: 0;
+  }
+
+  .details button {
+    margin-left: 0;
+    padding: 10px 25px;
+  }
+
+  .tshirt {
+    display: flex;
+    justify-content: center;
+    max-width: 85%;
+    margin-top: 20px;
+  }
+
+  .image-container img {
+    object-fit: contain;
+    max-width: 100%;
+    height: auto;
+    margin: 0;
+  }
+}
+
+/* Extra small screens (480px and below) */
+@media screen and (max-width: 480px) {
+  section {
+    padding: 15px;
+  }
+
+  .details {
+    max-width: 95%;
+    padding: 5% 5%;
+    text-align: center;
+  }
+
+  .details h1 {
+    font-size: 1.8rem;
+  }
+
+  .details blockquote {
+    font-size: 0.9rem;
+  }
+
+  .details button {
+    padding: 8px 20px;
+  }
+
+  .tshirt {
+    display: flex;
+    justify-content: center;
+    max-width: 80%;
+    margin-top: 15px;
+  }
+
+  .image-container img {
+    object-fit: contain;
+    max-width: 100%;
+    height: auto;
+  }
+}
